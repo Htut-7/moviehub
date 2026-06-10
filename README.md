@@ -1,38 +1,40 @@
 # MovieHub
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-ffca28?style=for-the-badge&logo=firebase&logoColor=black)
-![Firestore](https://img.shields.io/badge/Firestore-Firebase-orange?style=for-the-badge)
-![TMDB](https://img.shields.io/badge/TMDB-01B4E4?style=for-the-badge&logo=themoviedatabase&logoColor=white)
+<div align="center">
 
-MovieHub is a modern and responsive movie and TV show web application built with React, Vite, Firebase Authentication, Firestore Database, and TMDB API. Users can explore trending movies and TV shows, watch trailers, manage wishlists, and access protected user features.
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge\&logo=react\&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge\&logo=vite\&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)
+![TMDB](https://img.shields.io/badge/TMDB-01B4E4?style=for-the-badge\&logo=themoviedatabase\&logoColor=white)
+
+</div>
+
+## Overview
+
+MovieHub is a movie and TV show discovery application built with React, Firebase, and the TMDB API. Users can browse trending content, search for movies and TV shows, watch trailers, and save favorites to a personal wishlist.
 
 ## Features
 
-- User Authentication with Firebase
-- Protected Routes
-- Movie and TV Show Search
-- Movie and TV Show Detail Pages
-- Official Trailer Integration
-- Wishlist System with Firestore
-- Duplicate Wishlist Prevention
-- Pagination System
-- Responsive Design
-- Toast Notifications
-- Loading States and Error Handling
+* User authentication
+* Protected routes
+* Movie and TV show search
+* Movie and TV show details
+* Trailer integration
+* Wishlist management
+* Pagination
+* Responsive design
+* Loading and error states
 
-## Technologies Used
+## Tech Stack
 
-- React
-- Vite
-- Firebase Authentication
-- Firestore Database
-- TMDB API
-- React Router DOM
-- React Icons
-- React Toastify
-- CSS3
+* React
+* Vite
+* Firebase Authentication
+* Cloud Firestore
+* TMDB API
+* React Router
+* React Toastify
+* CSS3
 
 ## Installation
 
@@ -40,7 +42,47 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/Htut-7/moviehub.git
+```
 
+Navigate to the project directory:
+
+```bash
 cd moviehub
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
+```
+
+## Learning Outcomes
+
+This project helped develop skills in:
+
+* Authentication and route protection
+* API integration with TMDB
+* Firestore database operations
+* State management with React Hooks
+* Responsive web design
+* Building reusable React components
+
+## Future Improvements
+
+* Advanced filtering
+* User reviews and ratings
+* Personalized recommendations
+* Watch history tracking
+* Dark and light theme toggle
+
+## Author
+
+**Sithu Htut**
+
+GitHub: https://github.com/Htut-7
